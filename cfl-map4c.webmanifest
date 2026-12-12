@@ -1,0 +1,30 @@
+{
+  "id": "./map4c.html",
+  "name": "CFL Puzzle Map",
+  "short_name": "CFL Puzzle Map",
+  "start_url": "./map4c.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#061a46",
+  "icons": [
+    {
+      "src": "cfl-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "cfl-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "cfl-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
